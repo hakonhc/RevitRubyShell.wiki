@@ -11,5 +11,6 @@ EADescription1=
 EAAssembly1=pathto\RevitRubyShell.dll
 EAClassName1=RevitRubyShell.RevitRubyShellApplication
 
+For Revit 2011 add a .addin file to your user\Roaming\Autodesk\Revit\AddIns\2011, for instance a ruby.addin from the download page:
 
 This application is heavily inspired by RevitPythonShell (http://code.google.com/p/revitpythonshell/) and this article (http://blog.jimmy.schementi.com/2009/12/ironruby-rubyconf-2009-part-35.html) about embedding IronRuby.
