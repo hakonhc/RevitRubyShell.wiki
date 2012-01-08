@@ -1,7 +1,7 @@
 h1. RevitRubyShell
 
-RevitRubyShell is a ruby shell in Autodesk Revit to run ruby script inside Reivt using the Revit API and IronRuby.
+RevitRubyShell is a ruby shell in Autodesk Revit to run ruby script inside Revit using the Revit API and IronRuby.
 
-There is also a more automagic installer aviable "here":http://www.hclausen.net/RevitRubyShell/RevitRubyShellInstaller.application (IE only) or "here":http://www.hclausen.net/RevitRubyShell/setup.exe
+You could build from source and add the Add-in manually or using the add-in manager. There is also an automated installer available "here":http://www.hclausen.net/RevitRubyShell/RevitRubyShellInstaller.application (IE only) or "here":http://www.hclausen.net/RevitRubyShell/setup.exe
 
 This application is heavily inspired by RevitPythonShell (http://code.google.com/p/revitpythonshell/) and this article (http://blog.jimmy.schementi.com/2009/12/ironruby-rubyconf-2009-part-35.html) about embedding IronRuby.
